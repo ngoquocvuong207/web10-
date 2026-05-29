@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bảng so sánh Domain - Hosting - URL</title>
+  <style>
+    body {
+      font-family: Georgia, serif;
+      background: #0d1117;
+      color: #e6edf3;
+      max-width: 700px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    h1 {
+      font-size: 26px;
+      color: #58a6ff;
+      border-bottom: 2px solid #21262d;
+      padding-bottom: 12px;
+      margin-bottom: 28px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 15px;
+    }
+
+    thead tr {
+      background: #161b22;
+    }
+
+    thead th {
+      padding: 12px 16px;
+      text-align: left;
+      color: #58a6ff;
+      border-bottom: 2px solid #30363d;
+    }
+
+    tbody td {
+      padding: 13px 16px;
+      border-bottom: 1px solid #21262d;
+      vertical-align: top;
+      line-height: 1.6;
+    }
+
+    tbody tr:hover {
+      background: #161b22;
+    }
+
+    /* Màu riêng cho từng hàng */
+    tbody tr:nth-child(1) td:first-child { color: #79c0ff; font-weight: bold; }
+    tbody tr:nth-child(2) td:first-child { color: #56d364; font-weight: bold; }
+    tbody tr:nth-child(3) td:first-child { color: #e3b341; font-weight: bold; }
+
+    .example {
+      font-family: monospace;
+      font-size: 13px;
+      background: #161b22;
+      padding: 2px 8px;
+      border-radius: 4px;
+      color: #d2a8ff;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>So sánh Domain, Hosting và URL</h1>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Khái niệm</th>
+        <th>Định nghĩa</th>
+        <th>Ví dụ</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Domain</td>
+        <td>Tên miền — địa chỉ dễ nhớ để truy cập website, thay thế cho địa chỉ IP.</td>
+        <td><span class="example">example.com</span></td>
+      </tr>
+      <tr>
+        <td>Hosting</td>
+        <td>Dịch vụ lưu trữ — nơi chứa toàn bộ file, dữ liệu của website trên máy chủ.</td>
+        <td><span class="example">GitHub Pages, Netlify</span></td>
+      </tr>
+      <tr>
+        <td>URL</td>
+        <td>Địa chỉ đầy đủ để truy cập một tài nguyên cụ thể trên web, gồm protocol, domain, path, query và fragment.</td>
+        <td><span class="example">https://example.com/products/list?page=2#top</span></td>
+      </tr>
+    </tbody>
+  </table>
+
+</body>
+</html>
